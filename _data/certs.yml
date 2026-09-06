@@ -160,3 +160,9 @@
   category: Project Management
   file: "assets/data/certs/CertificateOfCompletion_Project Management Simplified.pdf"
   verify_url:
+- name: "Hikvision - Certified General Security Professional"
+  issuer: Hikvision eLearning
+  year: 2026
+  category: Cybersecurity
+  file: "assets/data/certs/hikvision.pdf"
+  verify_url: 
