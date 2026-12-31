@@ -166,7 +166,7 @@
   category: Cybersecurity
   file: "assets/data/certs/hikvision.pdf"
   verify_url: 
-  - name: "ISC2 CISSP Full Course & Practice Exam"
+- name: "ISC2 CISSP Full Course & Practice Exam"
   issuer: Udemy
   year: 2026
   category: Cybersecurity
