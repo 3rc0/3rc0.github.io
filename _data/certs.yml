@@ -1,3 +1,15 @@
+- name: "ISC2 CISSP Full Course & Practice Exam"
+  issuer: Udemy
+  year: 2026
+  category: Cybersecurity
+  file: "assets/data/certs/ISC2%20_CISSP_Full_Course_%26_Practice_Exam.pdf"
+  verify_url: ude.my/UC-5536f529-82d7-4e91-a116-23fafb00b7b2
+- name: CompTIA PenTest+ (PT0-003) Course
+  issuer: Udemy
+  year: 2025
+  category: Cybersecurity
+  file: assets/data/certs/Udemy_CompTIA_PT0_003_Diyar_Hussein.jpg
+  verify_url: https://ude.my/UC-0598a122-f1cf-4921-9351-91402e2bfe72
 - name: Azure Administrator Associate (AZ-104)
   issuer: Microsoft
   year: 2024
@@ -16,12 +28,6 @@
   category: Cybersecurity
   file: assets/data/certs/CompTIA_Security+_Diyar_Hussein.pdf
   verify_url: https://cp.certmetrics.com/comptia/en/public/verify/credential/Y3D3M356KNR1QT9J
-- name: CompTIA PenTest+ (PT0-003) Course
-  issuer: Udemy
-  year: 2025
-  category: Cybersecurity
-  file: assets/data/certs/Udemy_CompTIA_PT0_003_Diyar_Hussein.jpg
-  verify_url: https://ude.my/UC-0598a122-f1cf-4921-9351-91402e2bfe72
 - name: "Security Testing: Nmap Security Scanning"
   issuer: LinkedIn Learning
   year: 2020
@@ -166,9 +172,3 @@
   category: Cybersecurity
   file: "assets/data/certs/hikvision.pdf"
   verify_url: 
-- name: "ISC2 CISSP Full Course & Practice Exam"
-  issuer: Udemy
-  year: 2026
-  category: Cybersecurity
-  file: "assets/data/certs/ISC2%20_CISSP_Full_Course_%26_Practice_Exam.pdf"
-  verify_url: ude.my/UC-5536f529-82d7-4e91-a116-23fafb00b7b2
